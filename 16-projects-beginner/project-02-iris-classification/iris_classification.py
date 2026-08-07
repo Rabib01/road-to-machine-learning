@@ -3,6 +3,9 @@ Iris Flower Classification Project
 A complete implementation for beginners
 """
 
+import utils.http_session
+import utils.transport
+import utils.session
 import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
